@@ -41,10 +41,10 @@
     <string name="vb_manual">Der Browser ist nicht aufgegangen. Gehe selbst auf %1$s.</string>
     <string name="card_wifi_name">WLAN</string>
     <string name="card_wifi_off">Handy und PC im selben Netzwerk.</string>
-    <string name="card_wifi_on">Höre auf Port %1$s. Verbinde dich vom Handy aus.</string>
+    <string name="card_wifi_on">Warte auf Verbindungen an Port %1$s. Verbinde dich vom Handy aus.</string>
     <string name="card_usb_name">USB</string>
     <string name="card_usb_off">Geringste Latenz. Kabel anschließen.</string>
-    <string name="card_usb_on">Höre über das USB-Kabel.</string>
+    <string name="card_usb_on">Bereit für USB-Verbindungen.</string>
     <string name="card_bt_name">Bluetooth</string>
     <string name="card_bt_off">Ohne Kabel, höhere Latenz (etwa 120 ms).</string>
     <string name="card_bt_on">Höre über Bluetooth.</string>
@@ -70,7 +70,7 @@
     <string name="opt_startup">Mit Windows starten</string>
     <string name="opt_startupHint">CoMic öffnet sich beim Hochfahren</string>
     <string name="opt_tray">In den Infobereich minimieren</string>
-    <string name="opt_trayHint">Das X versteckt das Fenster, statt zu beenden</string>
+    <string name="opt_trayHint">Das X blendet das Fenster aus, statt CoMic zu beenden</string>
     <string name="opt_listen">Beim Öffnen zuhören</string>
     <string name="opt_listenHint">Sofort zuhören, wenn CoMic startet</string>
     <string name="opt_port">UDP-Port</string>
@@ -157,7 +157,7 @@
     <string name="ph_pairedPcs">Gekoppelte PCs</string>
     <string name="ph_inRange">Gekoppelt, in Reichweite</string>
     <string name="ph_outOfRange">Gekoppelt, außer Reichweite</string>
-    <string name="ph_btWarn">Kopple das Handy zuerst in den Bluetooth-Einstellungen von Windows. Bluetooth hat die höchste Latenz (100 bis 200 ms) und passt daher vor allem für Laptops.</string>
+    <string name="ph_btWarn">Kopple das Handy zuerst in den Bluetooth-Einstellungen von Windows. Bluetooth hat mit 100 bis 200 ms die höchste Latenz und eignet sich vor allem für Laptops.</string>
     <string name="ph_openBt">Bluetooth-Einstellungen öffnen</string>
     <string name="ph_via">Über</string>
     <string name="ph_quality">Qualität</string>
@@ -201,9 +201,9 @@
     <string name="ph_secondsShort">%1$s s</string>
     <string name="ph_notYet">Noch nicht</string>
     <string name="ph_underConstruction">Im Bau</string>
-    <string name="ph_soonEffects">Noch nicht gebaut. Der Steuerkanal ist da, aber die Stimme vom Telefon aus zu wechseln muss noch geschrieben werden. Bis dahin aendere sie in CoMic am PC.</string>
+    <string name="ph_soonEffects">Noch nicht verfügbar. Der Steuerkanal steht, aber der Stimmenwechsel vom Handy aus ist noch nicht möglich. Bis dahin kannst du die Stimme in CoMic am PC wechseln.</string>
     <string name="ph_voiceList">Die Stimmen auf deinem PC</string>
-    <string name="ph_tuneOnPc">Die leben auf dem PC. Sie vom Telefon aus zu bewegen ist noch nicht gebaut.</string>
+    <string name="ph_tuneOnPc">Die Regler befinden sich am PC. Eine Steuerung per Handy ist noch nicht möglich.</string>
     <string name="pro_title">Jede Stimme, wie du sie willst</string>
     <string name="pro_perk1">Alle Stimmen, auch die neuen aus Updates</string>
     <string name="pro_perk2">Tonhöhe, Verzerrung, Zittern und mehr einstellen</string>
